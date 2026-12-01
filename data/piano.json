@@ -196,7 +196,7 @@
       "cfu": 5,
       "semestre": 2,
       "frequenza": null,
-      "sessione": "s2706"
+      "sessione": "s2701"
     },
     {
       "appelli": [],
@@ -463,5 +463,5 @@
       "sessione": null
     }
   ],
-  "updatedAt": 1796084031809
+  "updatedAt": 1796084047092
 }
